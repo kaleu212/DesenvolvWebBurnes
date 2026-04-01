@@ -2,8 +2,13 @@
     margin: 0;
     padding: 0;
     font-family: Roboto, Arial;
+    scroll-behavior: smooth;
 }
 header{
+    position: fixed;
+    width: 100%;
+    background-color: white;
+    top: 0;
     border-bottom: 1px solid #333;
     text-align: center;
     padding: 5px;
@@ -15,6 +20,58 @@ header{
         }
     }
 }
+
+.banner {
+    margin-top: 120px;
+    img{
+        width: 100%;
+    }
+}
+
+main{
+    width: 400px;
+    margin: auto;
+    section{
+        padding: 70px 0;
+        .etiqueta, h2{
+            text-align: center;
+        }
+        .etiqueta{
+            color: red;
+        }
+    }
+    #quem-somos{
+        img{
+            margin: 30px 0;
+            width: 100%;
+            border-radius: 10px;
+        }    
+    }
+    #servicos{
+        background-color: #f1f1f1;
+        .grid{
+            margin: 30px 0;
+            .coluna{
+                border: 1px solid #CCC;
+                background-color: white;
+                border-radius: 10px;
+                text-align: center;
+                padding: 10px;
+                margin: 5px;
+                i{
+                    font-size: 42px;
+                    margin: 20px;
+                    color: red; 
+                }
+            }
+        }
+    }
+}
+
+/* https://https://fontawesome.com/*/
+
+/*regras para telas maiores de 480px*/
+
 
 @media (min-width: 480px){
     header{
@@ -40,5 +97,31 @@ header{
                 }
             }
         }
+    }/*fim do header*/
+
+    .banner{
+        margin-top: 80px;
     }
-}
+
+    main{
+        width: 1200px;
+        #quem-somos{
+            .grid{
+                display: inline-grid;
+                grid-template-columns: 30% 70%;
+                align-items: center;
+                .coluna{
+                    margin: 5px;
+                }
+            }
+        }
+        #servicos{
+            .grid{
+                width: 100%;
+                display: inline-grid;
+                grid-template-columns: 33% 33% 33%;
+            }
+        }
+
+    }
+}/*fim da media*/
